@@ -131,7 +131,7 @@ class BudgetProgressCard extends StatelessWidget {
                           const Padding(
                             padding: EdgeInsets.only(top: 4.0),
                             child: Text(
-                              '⚠️ Over budget by limit threshold!',
+                              'Over budget by limit threshold!',
                               style: TextStyle(color: Colors.red, fontSize: 11, fontWeight: FontWeight.w500),
                             ),
                           ),

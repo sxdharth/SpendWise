@@ -1,21 +1,21 @@
-# 💳 SpendWise - Flutter Expense Tracker App
+# SpendWise - Flutter Expense Tracker App
 
 **SpendWise** is a modern, cross-platform personal finance & expense tracking application built with **Flutter**, **Provider** state management, and **SQLite** local persistence.
 
 ---
 
-## 🌟 Key Features
+## Key Features
 
-* **📊 Interactive Financial Analytics**: Visual category spending breakdowns using `fl_chart`.
-* **💾 Local SQLite Database**: 100% offline, fast, and private data persistence using `sqflite`.
-* **💰 Budget Tracking**: Set monthly limits per category with dynamic progress bars and over-budget warnings.
-* **🔍 Search & Filter**: Filter transactions by title, category, or date range (`showDateRangePicker`).
-* **🎨 Material 3 Design**: Dark/light adaptive theme, glassmorphic cards, and smooth micro-animations.
-* **🇮🇳 INR (₹) Currency**: Customized for Indian Rupee financial tracking.
+* **Interactive Financial Analytics**: Visual category spending breakdowns using `fl_chart`.
+* **Local SQLite Database**: 100% offline, fast, and private data persistence using `sqflite`.
+* **Budget Tracking**: Set monthly limits per category with dynamic progress bars and over-budget warnings.
+* **Search & Filter**: Filter transactions by title, category, or date range (`showDateRangePicker`).
+* **Material 3 Design**: Dark/light adaptive theme, glassmorphic cards, and smooth micro-animations.
+* **INR (₹) Currency**: Customized for Indian Rupee financial tracking.
 
 ---
 
-## 🏗️ Architecture & Tech Stack
+## Architecture & Tech Stack
 
 * **Framework**: Flutter (Dart SDK ^3.5.0)
 * **State Management**: Provider (`Provider`, `ChangeNotifier`)
@@ -46,7 +46,7 @@ lib/
 
 ---
 
-## 🚀 Getting Started
+## Getting Started
 
 ### Prerequisites
 * Flutter SDK (3.24.0 or higher)
@@ -76,5 +76,5 @@ lib/
 
 ---
 
-## 📄 License
+## License
 This project is open-source and available under the [MIT License](LICENSE).
